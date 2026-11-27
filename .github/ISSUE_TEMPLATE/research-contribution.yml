@@ -1,0 +1,67 @@
+name: Research contribution
+description: Share a case study or measurement for research v2
+title: "[Research] "
+labels: ["research", "submitted"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing. A public case study is required (a published blog post or a public URL such as GitHub or a web page). Entries without one cannot be accepted. See CONTRIBUTING.md.
+  - type: input
+    id: case_study_url
+    attributes:
+      label: Case study URL
+      description: Published blog post, GitHub repository or web page with your method and data.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: finding
+    attributes:
+      label: Finding in two or three sentences
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Method
+      description: Tool or script, steps, how you measured.
+    validations:
+      required: true
+  - type: input
+    id: sample
+    attributes:
+      label: Sample size and dates
+      placeholder: "e.g. 40 queries, 320 results, 2027-01-10 to 2027-01-12"
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Location, device, browser, language
+      placeholder: "e.g. UK, Android Chrome, en-GB"
+    validations:
+      required: true
+  - type: input
+    id: data
+    attributes:
+      label: Raw data or screenshots link
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: What you did not test
+  - type: input
+    id: credit
+    attributes:
+      label: How to credit you (name and link)
+    validations:
+      required: true
+  - type: checkboxes
+    id: license
+    attributes:
+      label: License
+      options:
+        - label: I agree my entry is shared under CC BY 4.0, with credit to me.
+          required: true

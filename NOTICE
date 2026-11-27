@@ -1,0 +1,31 @@
+Meta Title and Description Lengths and Best Practices
+(Google SERP, AI Overviews, AI Mode and Open Graph)
+Copyright 2026 Albert Adaikkalam (bestseo-tips)
+Website: https://bestseo.tips
+LinkedIn: https://www.linkedin.com/in/albertalbs/
+Repository: https://github.com/albertalbs/meta-title-description-lengths-for-seo-ai-search
+
+This repository has two licenses:
+
+1. Code, scripts and the agent skill (src/, skill/, docs/ page code) are licensed
+   under the Apache License, Version 2.0 (see LICENSE).
+2. Written content (README.md, sop/, research/, CONTRIBUTING.md and the text of
+   docs/index.html) is licensed under Creative Commons Attribution 4.0
+   International (CC BY 4.0) (see LICENSE-CONTENT.md).
+
+You may use, share and change this work, including for client and commercial
+work. If you share it, a changed version or a part of it:
+- keep this NOTICE file, the LICENSE file and the "Author: bestseo-tips" lines
+  in code and skill files;
+- credit the written content as:
+  "Meta Title and Description SOP by Albert Adaikkalam (bestseo-tips),
+  https://bestseo.tips, CC BY 4.0" with a link to the repository;
+- say what you changed.
+
+The name "bestseo-tips", the bestseo.tips website and the author's name are not
+licensed for use as your own brand or to suggest endorsement.
+
+Third-party sources cited in the research files belong to their authors and
+publishers. They are summarized and linked for reference only and are not
+covered by these licenses. The author is not responsible for their content,
+accuracy or later changes.

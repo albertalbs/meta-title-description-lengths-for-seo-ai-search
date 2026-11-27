@@ -1,0 +1,136 @@
+<!-- WIDGET:surface -->
+<figure class="viz" id="viz-surface">
+  <div class="viz-head">
+    <p class="viz-kicker">Chart</p>
+    <p class="viz-title">How many characters each surface shows</p>
+    <p class="viz-sub">Every row carries its evidence level. The dark part of a bar is the safe range; the light part runs to the largest value seen or documented. The shaded band is the SOP aim and the solid line is the SOP limit. Drag the orange ruler, click a row, or use the arrow keys on the ruler to test any length: each row then shows whether it fits.</p>
+  </div>
+  <div class="seg" role="group" aria-label="Choose which tag to show">
+    <button type="button" class="seg-btn" data-surface="title" aria-pressed="true">Titles</button>
+    <button type="button" class="seg-btn" data-surface="desc" aria-pressed="false">Descriptions</button>
+  </div>
+  <div class="chart" id="chart-surface" role="group" aria-label="Characters shown per surface, with a draggable character ruler"></div>
+  <p class="ruler-readout" id="ruler-surface" aria-live="polite"></p>
+  <div class="legend" aria-hidden="true">
+    <span class="lg"><i class="sw sw-s1"></i>Safe range</span>
+    <span class="lg"><i class="sw sw-s1-soft"></i>Up to the largest value seen or documented</span>
+    <span class="lg"><i class="sw sw-band"></i>SOP aim</span>
+    <span class="lg"><i class="sw sw-line"></i>SOP limit</span>
+    <span class="lg"><i class="sw sw-s2"></i>Your ruler: fits = inside the safe range, at risk = past it but within the largest seen, over = past that</span>
+  </div>
+  <details class="viz-data"><summary>Show the data as a table</summary><div class="table-wrap" id="table-surface"></div></details>
+  <figcaption class="viz-cap">Sources: the Nov 2026 live test (Measured), platform docs (Official), Portent (Study), Screaming Frog and other SEO tools (Tool), OGTester, TechCompare and similar guides (Community). Rows that say "on a phone" come from the 27 Nov 2026 mobile round (phone emulation, 375 px); the other mobile rows are third-party figures.</figcaption>
+</figure>
+<!-- /WIDGET -->
+
+<!-- WIDGET:glyph -->
+<figure class="viz" id="viz-glyph">
+  <div class="viz-head">
+    <p class="viz-kicker">Chart</p>
+    <p class="viz-title">Character widths at Arial 20 px, and why "a check mark counts as 3 to 4 characters" misleads</p>
+    <p class="viz-sub">Switch the comparison. Against the thinnest letter, a check mark looks like 3.7 characters. Against an average letter it is about 1.6.</p>
+  </div>
+  <div class="seg" role="group" aria-label="Compare widths with">
+    <button type="button" class="seg-btn" data-glyph-base="narrow" aria-pressed="false">Compared with "i" (4.44 px)</button>
+    <button type="button" class="seg-btn" data-glyph-base="avg" aria-pressed="true">Compared with an average letter (10.5 px)</button>
+  </div>
+  <div class="chart" id="chart-glyph" role="img" aria-label="Pixel width of common characters at Arial 20 px"></div>
+  <div class="legend" aria-hidden="true">
+    <span class="lg"><i class="sw sw-s1"></i>Letters and punctuation</span>
+    <span class="lg"><i class="sw sw-s2"></i>Symbols people ask about</span>
+    <span class="lg"><i class="sw sw-ref"></i>Width of the comparison letter</span>
+  </div>
+  <details class="viz-data"><summary>Show the data as a table</summary><div class="table-wrap" id="table-glyph"></div></details>
+  <figcaption class="viz-cap">Model: standard Arial and Helvetica advance widths. The two check marks come from a fallback font, so their width varies a little by device. On top of width, CMS fields and plugins that count bytes or UTF-16 units charge 2 to 6 for one symbol.</figcaption>
+</figure>
+<!-- /WIDGET -->
+
+<!-- WIDGET:rewrite -->
+<figure class="viz" id="viz-rewrite">
+  <div class="viz-head">
+    <p class="viz-kicker">Chart</p>
+    <p class="viz-title">What goes with title rewrites</p>
+    <p class="viz-sub">Share of titles Google changed, or the share where an element was removed, by factor. Each bar names its metric and its study.</p>
+  </div>
+  <div class="chart" id="chart-rewrite" role="img" aria-label="Title rewrite rates by factor"></div>
+  <div class="legend" aria-hidden="true">
+    <span class="lg"><i class="sw sw-s1"></i>Zyppy, early 2022 data (80,959 titles, 2,370 sites)</span>
+    <span class="lg"><i class="sw sw-s2"></i>John McAlpin, Q1 2025 (24,886 observations)</span>
+  </div>
+  <details class="viz-data"><summary>Show the data as a table</summary><div class="table-wrap" id="table-rewrite"></div></details>
+  <figcaption class="viz-cap">The widely quoted "20.6% rewrite rate when the H1 matches the title" is left out on purpose: it is not in the Zyppy study text, so it stays unconfirmed. Study data; the two studies used different samples and methods, so compare bars within a study, not across them.</figcaption>
+</figure>
+<!-- /WIDGET -->
+
+<!-- WIDGET:measured -->
+<section class="viz-group" id="measured-charts" aria-labelledby="measured-charts-title">
+  <p class="viz-group-title" id="measured-charts-title">Charts of the measured data</p>
+  <p class="viz-group-sub" id="measured-meta">Desktop, US results.</p>
+
+  <figure class="viz" id="viz-cards">
+    <div class="viz-head">
+      <p class="viz-kicker">Measured</p>
+      <p class="viz-title">AI source cards: largest title that fit, and the first title that clipped</p>
+      <p class="viz-sub">The overlap between "fit" and "clip" is real: letter widths and line breaks decide, so the same length can fit in one title and clip in another.</p>
+    </div>
+    <div class="chart" id="chart-cards" role="img" aria-label="AI card title capacity by card type"></div>
+    <div class="legend" aria-hidden="true">
+      <span class="lg"><i class="sw sw-s1"></i>90% of fitting titles were this long or shorter (AI Overview)</span>
+      <span class="lg"><i class="sw sw-s1-soft"></i>Up to the largest title seen that fit</span>
+      <span class="lg"><i class="sw sw-mark"></i>First title seen that clipped</span>
+    </div>
+    <details class="viz-data"><summary>Show the data as a table</summary><div class="table-wrap" id="table-cards"></div></details>
+    <figcaption class="viz-cap" id="cap-cards"></figcaption>
+  </figure>
+
+  <figure class="viz" id="viz-brand">
+    <div class="viz-head">
+      <p class="viz-kicker">Measured</p>
+      <p class="viz-title">The same page on two surfaces: AI cards keep the brand the organic title drops</p>
+      <p class="viz-sub">Characters shown for the same page in the organic result and on its AI Overview source card. An end brand uses up AI card space, so add it only when the whole title, brand included, stays at or under 60.</p>
+    </div>
+    <div class="chart" id="chart-brand" role="img" aria-label="Organic title length against AI card title length for the same page"></div>
+    <div class="legend" aria-hidden="true">
+      <span class="lg"><i class="sw sw-s1"></i>Organic title</span>
+      <span class="lg"><i class="sw sw-s2"></i>Extra characters on the AI card</span>
+      <span class="lg"><i class="sw sw-line"></i>SOP limit, 60</span>
+    </div>
+    <details class="viz-data"><summary>Show the data as a table</summary><div class="table-wrap" id="table-brand"></div></details>
+    <figcaption class="viz-cap" id="cap-brand"></figcaption>
+  </figure>
+
+  <figure class="viz" id="viz-titles">
+    <div class="viz-head">
+      <p class="viz-kicker">Measured</p>
+      <p class="viz-title">Organic titles: shown in full against cut by Google</p>
+      <p class="viz-sub">Each bar spans the shortest to the longest title in the group, in characters as displayed (cut titles include the " ..." Google adds).</p>
+    </div>
+    <div class="chart" id="chart-titles" role="img" aria-label="Organic title lengths, full and cut"></div>
+    <div class="legend" aria-hidden="true">
+      <span class="lg"><i class="sw sw-s1"></i>Shown in full</span>
+      <span class="lg"><i class="sw sw-s2"></i>Cut by Google</span>
+      <span class="lg"><i class="sw sw-line"></i>SOP limit, 60</span>
+    </div>
+    <details class="viz-data"><summary>Show the data as a table</summary><div class="table-wrap" id="table-titles"></div></details>
+    <figcaption class="viz-cap" id="cap-titles"></figcaption>
+  </figure>
+
+  <figure class="viz" id="viz-snippets">
+    <div class="viz-head">
+      <p class="viz-kicker">Measured</p>
+      <p class="viz-title">Organic snippets: undated against dated, full against cut</p>
+      <p class="viz-sub">Dated lengths include the 14 to 15 characters of date and separator Google puts in front.</p>
+    </div>
+    <div class="chart" id="chart-snippets" role="img" aria-label="Snippet lengths by group"></div>
+    <div class="legend" aria-hidden="true">
+      <span class="lg"><i class="sw sw-s1"></i>Shown in full</span>
+      <span class="lg"><i class="sw sw-s2"></i>Cut by Google</span>
+      <span class="lg"><i class="sw sw-mark"></i>Average</span>
+      <span class="lg"><i class="sw sw-band"></i>SOP aim 145-155</span>
+      <span class="lg"><i class="sw sw-line"></i>SOP limit 160</span>
+    </div>
+    <details class="viz-data"><summary>Show the data as a table</summary><div class="table-wrap" id="table-snippets"></div></details>
+    <figcaption class="viz-cap" id="cap-snippets"></figcaption>
+  </figure>
+</section>
+<!-- /WIDGET -->

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this SOP, research or skill, please cite it as below."
+title: "Meta Title and Description Lengths and Best Practices Across Google SERP, AI Overviews, AI Mode and Open Graph"
+abstract: "Open research, a live measurement of how Google renders titles and snippets in the SERP, AI Overviews and AI Mode (Nov 2026), a final SOP and an AI agent skill for writing and auditing meta titles, meta descriptions and Open Graph tags."
+type: software
+version: 1.0.0
+date-released: 2026-11-26
+authors:
+  - family-names: Adaikkalam
+    given-names: Albert
+    alias: bestseo-tips
+    website: "https://bestseo.tips"
+repository-code: "https://github.com/albertalbs/meta-title-description-lengths-for-seo-ai-search"
+url: "https://albertalbs.github.io/meta-title-description-lengths-for-seo-ai-search/"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+keywords:
+  - SEO
+  - meta title
+  - meta description
+  - title tag length
+  - AI Overviews
+  - AI Mode
+  - Open Graph
+  - SERP
+  - AEO
+  - GEO
+  - AI search optimization

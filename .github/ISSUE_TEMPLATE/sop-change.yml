@@ -1,0 +1,49 @@
+name: SOP change proposal
+description: Propose a change to a rule or number in the SOP
+title: "[SOP] "
+labels: ["sop", "submitted"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        SOP changes go live only after maintainer review and only with strong evidence: an official platform source (Google, Bing, OpenAI, Anthropic, Perplexity, Meta, X, LinkedIn) or a reproducible measurement with published method and data. See CONTRIBUTING.md.
+  - type: input
+    id: section
+    attributes:
+      label: SOP section and rule
+      placeholder: "e.g. Section 3, meta title upper limit"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What the SOP says now
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence_type
+    attributes:
+      label: Evidence type
+      options:
+        - Official platform documentation or staff statement
+        - Reproducible measurement with published data
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence links and summary
+      description: Link the official page or your published method and raw data.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Who is affected and how
+      description: Which pages, workflows or skill checks change.

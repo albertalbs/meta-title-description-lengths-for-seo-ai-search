@@ -1,0 +1,7 @@
+# Every change needs the maintainer's review. Turn on "Require review from Code Owners"
+# in Settings, Branches (or Rules) for the main branch so this is enforced.
+*                     @albertalbs
+/sop/                 @albertalbs
+/skill/               @albertalbs
+/research/research-v1.md  @albertalbs
+/research/live-tests/ @albertalbs
