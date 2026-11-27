@@ -362,7 +362,7 @@ objective: "Better CTR in SERP, AI Overviews, AI Mode and social; not a ranking 
 10. Title tests, case studies and practitioner views
 11. Writing best practices the sources agree on
 12. Corrections to commonly repeated claims
-13. Our own research (Nov 2026 live measurement)
+13. Our own research (live measurement)
 14. Open questions and what to test next
 15. References (85, grouped Official, Studies, Tools, Community, Practitioners)
 
